@@ -1,0 +1,6 @@
+{
+  "name": "Tablez",
+  "description": "Offline football scouting analytics for leagues missed by major data providers, featuring league-adjusted ratings, player comparisons, shortlists, and stat alerts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
